@@ -1,0 +1,13 @@
+{
+  "name": "demo-node-vulnerable",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "traceroute": "1.0.0",
+    "pdf-image": "2.0.0"
+  }
+}

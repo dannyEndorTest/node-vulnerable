@@ -1,0 +1,7 @@
+/node_modules/
+/dist/
+/bin/
+/data/
+/.idea/
+/.vscode/
+.DS_Store
